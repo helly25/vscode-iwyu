@@ -1,5 +1,14 @@
 # Change Log
 
+# [1.0.3]
+
+* Fixed clean installs after TypeScript ESLint upgrades by removing the
+  incompatible optional native compiler alias and using the stable TypeScript 6
+  compiler explicitly for builds and watch mode.
+* Updated development dependencies, including ESLint and glob, and cleared
+  security advisories in `cross-spawn` and `minimatch`.
+* Pinned VS Code API types to the minimum supported version, 1.125.0.
+
 # [1.0.2]
 
 * Cleared development and publishing dependency advisories by updating Azure
