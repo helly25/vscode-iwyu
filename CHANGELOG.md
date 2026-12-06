@@ -2,6 +2,8 @@
 
 # [1.0.3]
 
+* Updated pre-commit hooks to 6.0.0 and removed obsolete dependency overrides,
+  allowing Mocha to use its supported `diff` 9 and `js-yaml` 5 dependencies.
 * Fixed clean installs after TypeScript ESLint upgrades by removing the
   incompatible optional native compiler alias and using the stable TypeScript 6
   compiler explicitly for builds and watch mode.
